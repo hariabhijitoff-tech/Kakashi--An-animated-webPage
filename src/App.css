@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  /* --primary-color: #242724; */
+  --primary-color: 		#748572;
+}
+
+body {
+  background-color: var(--primary-color);
+}
+
+@theme {
+  --font-telma: "Telma", cursive;
+}
